@@ -1,0 +1,7 @@
+2026-10-28 13:36:21 COPIED application.log -> output_py\backup\logs
+2026-10-28 13:36:21 COPIED data.csv -> output_py\backup\data
+2026-10-28 13:36:21 COPIED errors.log -> output_py\backup\logs
+2026-10-28 13:36:21 COPIED notes.txt -> output_py\backup\text
+2026-10-28 13:36:21 COPIED todo.txt -> output_py\backup\text
+2026-10-28 13:36:21 ARCHIVE output_py\archive\backup_20261028_133621.zip
+2026-10-28 13:36:21 DONE Files copied: 5

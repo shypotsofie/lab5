@@ -1,0 +1,7 @@
+2026-10-28 13:39:14 COPIED application.log -> output_ps\backup\logs
+2026-10-28 13:39:14 COPIED data.csv -> output_ps\backup\data
+2026-10-28 13:39:14 COPIED errors.log -> output_ps\backup\logs
+2026-10-28 13:39:14 COPIED notes.txt -> output_ps\backup\text
+2026-10-28 13:39:14 COPIED todo.txt -> output_ps\backup\text
+2026-10-28 13:39:15 ARCHIVE output_ps\archive\backup_20261028_133914.zip
+2026-10-28 13:39:15 DONE Files copied: 5
